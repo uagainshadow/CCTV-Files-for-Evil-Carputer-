@@ -1,0 +1,36 @@
+----------------------------------------------------------------
+Target: 172.20.10.1
+Geo: ?, ?
+Open ports: none
+No camera ports open
+
+----------------------------------------------------------------
+Target: 172.20.10.1
+Geo: ?, ?
+Open ports: none
+No camera ports open
+
+----------------------------------------------------------------
+Target: 172.20.10.1
+Geo: ?, ?
+Open ports: none
+No camera ports open
+
+----------------------------------------------------------------
+Target: 172.20.10.1
+Geo: ?, ?
+Open ports: none
+No camera ports open
+
+----------------------------------------------------------------
+Target: 172.20.10.1
+Geo: ?, ?
+Open ports: none
+No camera ports open
+
+----------------------------------------------------------------
+Target: 178.20.10.1
+Geo: Mainz, DE
+Open ports: none
+No camera ports open
+
